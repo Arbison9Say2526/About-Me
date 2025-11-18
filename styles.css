@@ -1,0 +1,17 @@
+   h2 {
+       color: navajowhite;
+   }
+
+h1 {
+    color: grey;
+}
+
+ul{
+    color: navy;
+}
+container{
+    color: rgb(202, 0, 67);
+}
+.hero-image{
+background-image: url(https://chat.google.com/u/0/api/get_attachment_url?url_type=FIFE_URL&content_type=image%2Fjpeg&attachment_token=AOo0EEVhRU0t%2FhHzFikDRMbnI0ibiL2xlYYPrQdZoIdOVnT2Nh3xQpczMKrMTZAeFr4G93CSykPnwCU3HiEgFNIl%2BD41c1r4XB9KLebvjN%2BVyXAtRIMx%2FumWMBpb2KlZwk5oT1zyiiENU9QMANMNsOEDy8Cxlen4XoFwNDQ4PMxK6bSZ6Y%2B5rwdiQcfvcnxG%2FvnhDMSAx0dkKvQDv2zu84sgb1z%2FIknT1%2B%2F9%2B1Ly3xwExX%2FSFSx5DHwlrVlpnxZOsncW%2FNWzGvHc7AcbDQcg72Fjc9AeZYt5tKrRznMoAZu449hEUTf8%2BofiNQpXxR6GBzV9BJiaVM%2BYTmP3jZ8a%2BXSTSefN1gLefwtHveE%2FIYZn5uen1aMZVHaWhjbtAhHU6f0KuLbIPgzsIWV8g%2BNsBjtdkP69Gzcvr%2FvT3Hbnf%2FwpQwsT56obr4TWIZUINypGp7Utenp15%2BGepyG0LMIdQvHYc%2FU2rbNmHOHLB3vA74YZnazqcOOj3iTOIJ5PqB0AHZUOSRVmfn3NsAmYySB1DzK79rW9BiqsmEUolRM1C%2BjS2XOM91SUa7saKNgcmaw6uyi%2BUlQ%2BTXK8MCa8HE5XW0w%2BPO2%2FI0ETbF3NCyx6EGwbUb7Q15abvJb0JJc%3D&allow_caching=true&sz=w512)
+}
